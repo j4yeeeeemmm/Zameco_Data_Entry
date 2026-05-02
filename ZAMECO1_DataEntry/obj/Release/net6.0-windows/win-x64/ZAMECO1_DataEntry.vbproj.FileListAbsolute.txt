@@ -1,0 +1,5 @@
+C:\Users\63930\Desktop\PROJECTS\ZAMECO1_DataEntry\ZAMECO1_DataEntry\obj\Release\net6.0-windows\win-x64\ZAMECO1_DataEntry.vbproj.AssemblyReference.cache
+C:\Users\63930\Desktop\PROJECTS\ZAMECO1_DataEntry\ZAMECO1_DataEntry\obj\Release\net6.0-windows\win-x64\ZAMECO1_DataEntry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\63930\Desktop\PROJECTS\ZAMECO1_DataEntry\ZAMECO1_DataEntry\obj\Release\net6.0-windows\win-x64\ZAMECO1_DataEntry.AssemblyInfoInputs.cache
+C:\Users\63930\Desktop\PROJECTS\ZAMECO1_DataEntry\ZAMECO1_DataEntry\obj\Release\net6.0-windows\win-x64\ZAMECO1_DataEntry.AssemblyInfo.vb
+C:\Users\63930\Desktop\PROJECTS\ZAMECO1_DataEntry\ZAMECO1_DataEntry\obj\Release\net6.0-windows\win-x64\ZAMECO1_DataEntry.vbproj.CoreCompileInputs.cache
